@@ -1,0 +1,11 @@
+{
+  "method": "htdemucs",
+  "device": "cpu",
+  "shifts": 0,
+  "overlap": 0.25,
+  "sample_rate": 44100,
+  "samples": 11895852,
+  "duration": 269.74721088435376,
+  "source_sha256": "0c1a866751042dae234794a45736c52c13a89994da9fccea838cc91ede2d8511",
+  "vocals_path": "01_输入/本地私有/vocals.wav"
+}

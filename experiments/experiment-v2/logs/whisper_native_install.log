@@ -1,0 +1,27 @@
+Using Python 3.12.9 environment at: experiments\experiment-v2\.venv
+WARN Skipping file for regex: regex-2013-02-16.tar.gz
+WARN Skipping file for regex: regex-2013-02-23.tar.gz
+WARN Skipping file for regex: regex-2013-03-11.tar.gz
+WARN Skipping file for regex: regex-2013-05-21.tar.gz
+WARN Skipping file for regex: regex-2013-06-05.tar.gz
+WARN Skipping file for regex: regex-2013-06-26.tar.gz
+WARN Skipping file for regex: regex-2013-08-04.tar.gz
+WARN Skipping file for regex: regex-2013-10-04.tar.gz
+WARN Skipping file for regex: regex-2013-10-12.tar.gz
+WARN Skipping file for regex: regex-2013-10-21.tar.gz
+WARN Skipping file for regex: regex-2013-10-22.tar.gz
+WARN Skipping file for regex: regex-2013-10-23.tar.gz
+WARN Skipping file for regex: regex-2013-10-24.tar.gz
+WARN Skipping file for regex: regex-2013-10-25.tar.gz
+WARN Skipping file for regex: regex-2013-10-26.tar.gz
+WARN Skipping file for regex: regex-2013-11-29.tar.gz
+WARN Skipping file for regex: regex-2013-12-31.tar.gz
+Resolved 24 packages in 4.74s
+   Building openai-whisper==20250625
+      Built openai-whisper==20250625
+Prepared 4 packages in 3.85s
+Installed 4 packages in 65ms
+ + more-itertools==11.2.1
+ + openai-whisper==20250625
+ + regex==2026.11.9
+ + tiktoken==0.14.0

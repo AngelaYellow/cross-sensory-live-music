@@ -1,0 +1,22 @@
+[
+  {
+    "file": "AutoMV_picture.py",
+    "sha256": "b9a39d55e3be189c44d2156d5b55305143be660311e42288325b8cca2fd6e6ed"
+  },
+  {
+    "file": "AutoMV_gemini_verify.py",
+    "sha256": "72ae5828828bb79b3048e6e62d8b608d374fe09bc22e640af6bb55d473bbb194"
+  },
+  {
+    "file": "AutoMV_main.py",
+    "sha256": "974a4e3f34505912fb8804500469327c4da21a762eb5c2c0457945955bfd205c"
+  },
+  {
+    "file": "AutoMV_README.md",
+    "sha256": "e1000601164e3e11fccb1b6131834e48af0281695b10648ef5209a0f4fb5abed"
+  },
+  {
+    "file": "AutoMV_LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  }
+]

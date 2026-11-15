@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-14T19:50:08.416Z",
+  "title": "Design System: 晴天 · 关键帧评审",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "炭灰",
+        "tonalRamp": [
+          "oklch(15% 0.0050 248.07)",
+          "oklch(26.43% 0.0050 248.07)",
+          "oklch(37.86% 0.0050 248.07)",
+          "oklch(49.29% 0.0050 248.07)",
+          "oklch(60.71% 0.0050 248.07)",
+          "oklch(72.14% 0.0050 248.07)",
+          "oklch(83.57% 0.0050 248.07)",
+          "oklch(95% 0.0050 248.07)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "表面灰",
+        "tonalRamp": [
+          "oklch(15% 0.0058 236.77)",
+          "oklch(26.43% 0.0058 236.77)",
+          "oklch(37.86% 0.0058 236.77)",
+          "oklch(49.29% 0.0058 236.77)",
+          "oklch(60.71% 0.0058 236.77)",
+          "oklch(72.14% 0.0058 236.77)",
+          "oklch(83.57% 0.0058 236.77)",
+          "oklch(95% 0.0058 236.77)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "分隔灰",
+        "tonalRamp": [
+          "oklch(15% 0.0064 228.99)",
+          "oklch(26.43% 0.0064 228.99)",
+          "oklch(37.86% 0.0064 228.99)",
+          "oklch(49.29% 0.0064 228.99)",
+          "oklch(60.71% 0.0064 228.99)",
+          "oklch(72.14% 0.0064 228.99)",
+          "oklch(83.57% 0.0064 228.99)",
+          "oklch(95% 0.0064 228.99)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "暖白",
+        "tonalRamp": [
+          "oklch(15% 0.0068 97.35)",
+          "oklch(26.43% 0.0068 97.35)",
+          "oklch(37.86% 0.0068 97.35)",
+          "oklch(49.29% 0.0068 97.35)",
+          "oklch(60.71% 0.0068 97.35)",
+          "oklch(72.14% 0.0068 97.35)",
+          "oklch(83.57% 0.0068 97.35)",
+          "oklch(95% 0.0068 97.35)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "雾灰",
+        "tonalRamp": [
+          "oklch(15% 0.0058 182.98)",
+          "oklch(26.43% 0.0058 182.98)",
+          "oklch(37.86% 0.0058 182.98)",
+          "oklch(49.29% 0.0058 182.98)",
+          "oklch(60.71% 0.0058 182.98)",
+          "oklch(72.14% 0.0058 182.98)",
+          "oklch(83.57% 0.0058 182.98)",
+          "oklch(95% 0.0058 182.98)"
+        ]
+      },
+      "gold": {
+        "role": "primary",
+        "displayName": "浅金",
+        "tonalRamp": [
+          "oklch(15% 0.0771 81.46)",
+          "oklch(26.43% 0.0771 81.46)",
+          "oklch(37.86% 0.0771 81.46)",
+          "oklch(49.29% 0.0771 81.46)",
+          "oklch(60.71% 0.0771 81.46)",
+          "oklch(72.14% 0.0771 81.46)",
+          "oklch(83.57% 0.0771 81.46)",
+          "oklch(95% 0.0771 81.46)"
+        ]
+      },
+      "pass": {
+        "role": "status",
+        "displayName": "浅灰绿",
+        "tonalRamp": [
+          "oklch(15% 0.0519 169.49)",
+          "oklch(26.43% 0.0519 169.49)",
+          "oklch(37.86% 0.0519 169.49)",
+          "oklch(49.29% 0.0519 169.49)",
+          "oklch(60.71% 0.0519 169.49)",
+          "oklch(72.14% 0.0519 169.49)",
+          "oklch(83.57% 0.0519 169.49)",
+          "oklch(95% 0.0519 169.49)"
+        ]
+      },
+      "fail": {
+        "role": "status",
+        "displayName": "浅陶粉",
+        "tonalRamp": [
+          "oklch(15% 0.0785 41.57)",
+          "oklch(26.43% 0.0785 41.57)",
+          "oklch(37.86% 0.0785 41.57)",
+          "oklch(49.29% 0.0785 41.57)",
+          "oklch(60.71% 0.0785 41.57)",
+          "oklch(72.14% 0.0785 41.57)",
+          "oklch(83.57% 0.0785 41.57)",
+          "oklch(95% 0.0785 41.57)"
+        ]
+      },
+      "recommendation": {
+        "role": "neutral",
+        "displayName": "推荐暗灰",
+        "tonalRamp": [
+          "oklch(15% 0.0062 214.42)",
+          "oklch(26.43% 0.0062 214.42)",
+          "oklch(37.86% 0.0062 214.42)",
+          "oklch(49.29% 0.0062 214.42)",
+          "oklch(60.71% 0.0062 214.42)",
+          "oklch(72.14% 0.0062 214.42)",
+          "oklch(83.57% 0.0062 214.42)",
+          "oklch(95% 0.0062 214.42)"
+        ]
+      },
+      "dialog": {
+        "role": "neutral",
+        "displayName": "详情暗灰",
+        "tonalRamp": [
+          "oklch(15% 0.0060 236.83)",
+          "oklch(26.43% 0.0060 236.83)",
+          "oklch(37.86% 0.0060 236.83)",
+          "oklch(49.29% 0.0060 236.83)",
+          "oklch(60.71% 0.0060 236.83)",
+          "oklch(72.14% 0.0060 236.83)",
+          "oklch(83.57% 0.0060 236.83)",
+          "oklch(95% 0.0060 236.83)"
+        ]
+      },
+      "image-black": {
+        "role": "neutral",
+        "displayName": "作品黑",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.00)",
+          "oklch(26.43% 0.0000 0.00)",
+          "oklch(37.86% 0.0000 0.00)",
+          "oklch(49.29% 0.0000 0.00)",
+          "oklch(60.71% 0.0000 0.00)",
+          "oklch(72.14% 0.0000 0.00)",
+          "oklch(83.57% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "scrollbar": {
+        "role": "neutral",
+        "displayName": "滚动灰青",
+        "tonalRamp": [
+          "oklch(15% 0.0084 196.92)",
+          "oklch(26.43% 0.0084 196.92)",
+          "oklch(37.86% 0.0084 196.92)",
+          "oklch(49.29% 0.0084 196.92)",
+          "oklch(60.71% 0.0084 196.92)",
+          "oklch(72.14% 0.0084 196.92)",
+          "oklch(83.57% 0.0084 196.92)",
+          "oklch(95% 0.0084 196.92)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "body": {
+        "displayName": "中文正文",
+        "purpose": "离线系统字体回退链；页面正文和普通按钮。"
+      },
+      "label": {
+        "displayName": "资料标签",
+        "purpose": "时间、元信息及辅助证据。"
+      },
+      "caption": {
+        "displayName": "候选说明",
+        "purpose": "推荐图标签与简短说明。"
+      }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "mobile-max",
+        "value": "720px"
+      },
+      {
+        "name": "desktop-start",
+        "value": "721px"
+      },
+      {
+        "name": "compact-max",
+        "value": "1000px"
+      },
+      {
+        "name": "wide-min",
+        "value": "1400px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "文字边框按钮",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "实际常规按钮：透明底，悬停浅金边框，键盘焦点轮廓；未添加未实现的按下或禁用状态。",
+      "html": "<button class=\"ds-button\">下一张</button>",
+      "css": ".ds-button{font-family:\"Microsoft YaHei\",\"PingFang SC\",system-ui,sans-serif;font-size:15px;line-height:1.75;color:var(--text,#edece7);background:transparent;border:1px solid var(--line,#3a3e40);padding:8px 14px;cursor:pointer}.ds-button:hover{border-color:var(--gold,#dfc18c)}.ds-button:focus-visible{outline:3px solid var(--gold,#dfc18c);outline-offset:4px}"
+    },
+    {
+      "name": "文件链接",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "实际带下划线的浅金文件链接；示例仅展示样式。",
+      "html": "<a class=\"ds-link\" href=\"#ds-audio\">68 BPM 音频</a>",
+      "css": ".ds-link{font-family:\"Microsoft YaHei\",\"PingFang SC\",system-ui,sans-serif;font-size:15px;line-height:1.75;color:var(--gold,#dfc18c);text-underline-offset:4px}.ds-link:focus-visible{outline:3px solid var(--gold,#dfc18c);outline-offset:4px}"
+    },
+    {
+      "name": "章节锚点导航",
+      "kind": "nav",
+      "description": "自然换行，无常驻选中态；手机字号缩小。",
+      "html": "<nav class=\"ds-nav\" aria-label=\"章节导航\"><a href=\"#C1\">C1 掌心的旧光</a><a href=\"#C2\">C2 风雨把手分开</a><a href=\"#C3\">C3 隔隙再靠近</a><a href=\"#C4\">C4 余温没有握住</a></nav>",
+      "css": ".ds-nav{font-family:\"Microsoft YaHei\",\"PingFang SC\",system-ui,sans-serif;font-size:15px;line-height:1.75;display:flex;gap:12px 26px;flex-wrap:wrap;padding:10px 0 0}.ds-nav a{font-size:14px;color:var(--gold,#dfc18c);text-decoration:none}.ds-nav a:focus-visible{outline:3px solid var(--gold,#dfc18c);outline-offset:4px}@media(max-width:720px){.ds-nav{gap:10px 18px}.ds-nav a{font-size:12px}}"
+    },
+    {
+      "name": "折叠资料",
+      "kind": "custom",
+      "description": "浏览器原生展开标记，默认折叠；点击或键盘可直接展开。",
+      "html": "<details class=\"ds-disclosure\"><summary>章节时间 · 成形、半成形与流散</summary><p>关键帧展示成形主体；章内其他演唱句为半成形，器乐与句间窗口为流散，具体见时间轴。</p></details>",
+      "css": ".ds-disclosure{font-family:\"Microsoft YaHei\",\"PingFang SC\",system-ui,sans-serif;font-size:15px;line-height:1.75;color:var(--text,#edece7);border-bottom:1px solid var(--line,#3a3e40);padding:8px 0}.ds-disclosure summary{cursor:pointer;list-style-position:outside;margin-left:18px;font-weight:600;min-height:28px}.ds-disclosure summary:focus-visible{outline:3px solid var(--gold,#dfc18c);outline-offset:4px}.ds-disclosure p{margin:8px 0 14px}.ds-disclosure::selection,.ds-disclosure ::selection{background:var(--gold,#dfc18c);color:var(--bg,#16181a)}"
+    },
+    {
+      "name": "章节推荐说明",
+      "kind": "custom",
+      "refersTo": "recommendation",
+      "description": "平面底色与中性底部分隔；使用真实第一章推荐作样式示例，不新增评分。",
+      "html": "<div class=\"ds-recommend\"><span>本章推荐</span><button class=\"ds-button\">查看 C1_A_R2_01</button><strong>29/30</strong><p>完整五瓣花、两枚尖叶和双掌共托一眼可读，掌根黑缝修复了粘连，前景微点与后景虚化光波贴近参考；花心略偏花蕊束而非点状。</p></div>",
+      "css": ".ds-button{font-family:\"Microsoft YaHei\",\"PingFang SC\",system-ui,sans-serif;font-size:15px;line-height:1.75;color:var(--text,#edece7);background:transparent;border:1px solid var(--line,#3a3e40);padding:8px 14px;cursor:pointer}.ds-button:hover{border-color:var(--gold,#dfc18c)}.ds-button:focus-visible{outline:3px solid var(--gold,#dfc18c);outline-offset:4px}.ds-recommend{font-family:\"Microsoft YaHei\",\"PingFang SC\",system-ui,sans-serif;font-size:15px;line-height:1.75;color:var(--text,#edece7);background:var(--recommendation,#1c2021);border-bottom:1px solid var(--line,#3a3e40);padding:8px 14px;margin:22px 0 28px}.ds-recommend>span{color:var(--gold,#dfc18c);margin-right:14px;font-size:13px}.ds-recommend>.ds-button{padding:4px 10px;margin-right:10px;font-size:14px}.ds-recommend>strong{color:var(--gold,#dfc18c);font-size:13px}.ds-recommend p{margin:8px 0 2px;font-size:14px;max-width:1150px}"
+    },
+    {
+      "name": "预评审状态与评分",
+      "kind": "custom",
+      "description": "文字与颜色共同表达状态，六项桌面六列／手机三列；真实第一章推荐评分示例。",
+      "html": "<div class=\"ds-score-wrap\"><p class=\"ds-total\">A–F 总分 29/30 · 预评审通过</p><div class=\"ds-scores\"><div><strong>A 4/5</strong><small>意象与固定外观</small></div><div><strong>B 5/5</strong><small>章节成形与状态</small></div><div><strong>C 5/5</strong><small>所属方向风格</small></div><div><strong>D 5/5</strong><small>主体分离与粒子化潜力</small></div><div><strong>E 5/5</strong><small>歌词语义对应</small></div><div><strong>F 5/5</strong><small>参考图的具象程度</small></div></div></div>",
+      "css": ".ds-score-wrap{font-family:\"Microsoft YaHei\",\"PingFang SC\",system-ui,sans-serif;font-size:15px;line-height:1.75;color:var(--text,#edece7)}.ds-total{font-size:16px;color:var(--pass,#a9d5c4)}.ds-scores{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:18px 0}.ds-scores>div{border-top:1px solid var(--line,#3a3e40);padding-top:8px}.ds-scores strong{font-size:21px}.ds-scores small{display:block;color:var(--muted,#aeb3b2);line-height:1.6;font-size:12px}@media(max-width:720px){.ds-scores{grid-template-columns:repeat(3,1fr)}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "暗中性展签",
+    "overview": "当前界面用深灰底、细分隔和稳定编号组织作品，浅金指出可点击入口与推荐信息。图像是主要视觉材料；界面文字解释章节状态、候选差异及预评审理由，避免用页面装饰替代作品本身。此名称概括已实现结果，不新增一个等待批准的设计方向。\n\n这是基于实际构建的记录：以 [评审页.html](评审页.html) 的内嵌 CSS、HTML 和脚本为准，并核对 [桌面首屏](logs/ui/desktop-top.png)、[桌面章节](logs/ui/desktop-chapter.png)、[手机详情](logs/ui/mobile-dialog.png) 及 [功能记录](logs/ui/verification.json)。用户授权直接实现；不存在已批准的网页概念图，因此不宣称像素对齐某张 comp。方向脚本 key c65c7a6d 只有会话补充陈述，原始输出与 QUALITY BAR card 未保存，不能据此认证设计上限。finish_verdict.md 的 ship 仅覆盖先前列出的六项界面修复。",
+    "keyCharacteristics": [
+      "暗中性底色、平面展位、真实图像及克制的浅金强调。",
+      "同一章节内并列比较方向，窄屏按相同顺序纵向阅读。",
+      "编号、时间、评分与完整状态文字可核对；通过状态有明确文字。",
+      "资料与播放器可展开，图像可进入原生详情对话框。",
+      "单文件 HTML 配合相对路径图片、音频；无网络字体或外部脚本依赖。"
+    ],
+    "rules": [],
+    "dos": [
+      "**Do** 保留图片的完整比例、编号和状态，并让同章方向可直接比较。",
+      "**Do** 用原生展开与详情承载长资料，保留顶部两条清楚命名的音频入口。",
+      "**Do** 为键盘可操作的按钮、链接和 summary 保留清晰焦点轮廓。",
+      "**Do** 将通过／未通过、评分及推荐明确称为预评审，保持用户最终选择的边界。",
+      "**Do** 保持图片、音频与文档的相对文件路径，随 HTML 一同保留所需目录。"
+    ],
+    "donts": [
+      "**Don't** 为狭窄屏幕硬塞三列方向，或裁掉作品以填满图框。",
+      "**Don't** 用纯颜色替代状态文字，或隐藏未通过候选与已记录缺陷。",
+      "**Don't** 恢复已清除的装饰性页首小标签、推荐金色侧条和 Unicode 操作图标。",
+      "**Don't** 将图像生成缺陷、静态可粒子化判断或六项界面修复的 ship 扩写为用户批准、Unity 实现或整页无缺陷认证。"
+    ]
+  }
+}

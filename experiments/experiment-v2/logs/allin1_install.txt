@@ -1,0 +1,22 @@
+Using Python 3.12.9 environment at: experiments\experiment-v2\.venv
+Resolved 65 packages in 3.11s
+   Building antlr4-python3-runtime==4.9.3
+Downloading fonttools (2.4MiB)
+Downloading matplotlib (8.9MiB)
+      Built antlr4-python3-runtime==4.9.3
+ Downloaded fonttools
+ Downloaded matplotlib
+Prepared 12 packages in 32.53s
+Installed 12 packages in 882ms
+ + allin1==1.1.0
+ + antlr4-python3-runtime==4.9.3
+ + contourpy==1.4.0
+ + cycler==0.12.1
+ + fonttools==4.68.0
+ + hydra-core==1.3.8
+ + kiwisolver==1.5.1
+ + matplotlib==3.11.2
+ + omegaconf==2.3.1
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + tzdata==2026.6

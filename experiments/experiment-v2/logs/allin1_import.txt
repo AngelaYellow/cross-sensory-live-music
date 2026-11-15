@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "D:\Works\智能交互设计\cross-sensory-live-music\experiments\experiment-v2\.venv\Lib\site-packages\allin1\__init__.py", line 1, in <module>
+    from .analyze import analyze
+  File "D:\Works\智能交互设计\cross-sensory-live-music\experiments\experiment-v2\.venv\Lib\site-packages\allin1\analyze.py", line 6, in <module>
+    from .spectrogram import extract_spectrograms
+  File "D:\Works\智能交互设计\cross-sensory-live-music\experiments\experiment-v2\.venv\Lib\site-packages\allin1\spectrogram.py", line 6, in <module>
+    from madmom.audio.signal import FramedSignalProcessor, Signal
+ModuleNotFoundError: No module named 'madmom'

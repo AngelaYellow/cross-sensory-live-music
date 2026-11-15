@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "actual_images": 40,
+  "unique_image_hashes": 40,
+  "pre_review_pass": 32,
+  "pre_review_fail": 8,
+  "chapters_continuous": true,
+  "lyric_units": 50,
+  "low_confidence_units": 21,
+  "click_tracks": 2,
+  "reference_images": 8,
+  "private_files_ignored": 11,
+  "tracked_audio_or_lyrics": 0,
+  "v1_diff_empty": true,
+  "offline_ui": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "images": 52,
+      "bad": 0,
+      "audios": [
+        {
+          "duration": 269.747211,
+          "readyState": 4,
+          "error": null
+        },
+        {
+          "duration": 269.747211,
+          "readyState": 4,
+          "error": null
+        }
+      ],
+      "modalNavigation": true,
+      "escapeClosed": true,
+      "audioPlayback": true,
+      "errors": [],
+      "remoteRequests": []
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "scrollWidth": 390,
+      "images": 52,
+      "bad": 0,
+      "audios": [
+        {
+          "duration": 269.747211,
+          "readyState": 4,
+          "error": null
+        },
+        {
+          "duration": 269.747211,
+          "readyState": 4,
+          "error": null
+        }
+      ],
+      "modalNavigation": true,
+      "escapeClosed": true,
+      "audioPlayback": true,
+      "errors": [],
+      "remoteRequests": []
+    }
+  ],
+  "caveats": [
+    "文件检查不等于人工审美通过",
+    "固定外观已完整注入40次，但生成存在花心、瓣形、手指等偏差，见逐图评审",
+    "歌词对齐仍有21个低置信度单元",
+    "未验证Unity粒子转换或性能"
+  ]
+}

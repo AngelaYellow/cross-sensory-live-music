@@ -1,0 +1,40 @@
+const {chromium}=require('C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/playwright');
+const path=require('path'),fs=require('fs'),{pathToFileURL}=require('url');
+const root=path.resolve(__dirname,'..'),out=path.join(root,'logs','ui');
+fs.mkdirSync(out,{recursive:true});
+(async()=>{
+ const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+ const results=[];
+ for(const [name,width,height] of [['desktop',1440,1000],['mobile',390,844]]){
+  const context=await browser.newContext({viewport:{width,height},offline:true});
+  const page=await context.newPage();const errors=[],remote=[];
+  page.on('pageerror',e=>errors.push(String(e)));page.on('request',r=>{if(/^https?:/.test(r.url()))remote.push(r.url());});
+  await page.goto(pathToFileURL(path.join(root,'评审页.html')).href);
+  await page.evaluate(()=>Promise.all([...document.querySelectorAll('main img')].map(i=>i.decode())));
+  const main=await page.evaluate(()=>({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,images:[...document.querySelectorAll('main img')].length,bad:[...document.querySelectorAll('main img')].filter(i=>!i.complete||!i.naturalWidth).length,audios:[...document.querySelectorAll('audio')].map(a=>({duration:a.duration,readyState:a.readyState,error:a.error?.code||null}))}));
+  await page.screenshot({path:path.join(out,name+'-top.png')});
+  await page.locator('#C1').evaluate(e=>e.scrollIntoView({block:'start'}));
+  await page.screenshot({path:path.join(out,name+'-chapter.png')});
+  await page.screenshot({path:path.join(out,name+'-full.png'),fullPage:true});
+  await page.locator('#C1 .featured').first().click();
+  await page.locator('#viewer[open]').waitFor();
+  await page.locator('#viewer-image').evaluate(i=>i.decode());
+  await page.screenshot({path:path.join(out,name+'-dialog.png')});
+  const before=await page.locator('#viewer-title').textContent();
+  await page.locator('#next').click();
+  const after=await page.locator('#viewer-title').textContent();
+  await page.keyboard.press('Escape');
+  const closed=!(await page.locator('#viewer').evaluate(d=>d.open));
+  const audio=page.locator('audio').first();
+  await audio.evaluate(async a=>{a.muted=true;a.currentTime=30;await a.play();});
+  await page.waitForTimeout(400);
+  const played=await audio.evaluate(a=>!a.paused&&a.currentTime>30);
+  await audio.evaluate(a=>a.pause());
+  results.push({name,...main,modalNavigation:before!==after,escapeClosed:closed,audioPlayback:played,errors,remoteRequests:remote});
+  await context.close();
+ }
+ await browser.close();
+ fs.writeFileSync(path.join(out,'verification.json'),JSON.stringify(results,null,2));
+ console.log(JSON.stringify(results,null,2));
+ if(results.some(r=>r.scrollWidth>r.width||r.bad||r.errors.length||r.remoteRequests.length||!r.modalNavigation||!r.escapeClosed||!r.audioPlayback||r.audios.some(a=>a.error||!a.duration)))process.exitCode=1;
+})().catch(e=>{console.error(e);process.exitCode=1});

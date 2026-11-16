@@ -1,0 +1,34 @@
+{
+  "status": "pass",
+  "scope": "仅研究附件与数据一致性；非Unity测试",
+  "main_documents": [
+    {
+      "name": "技术报告.md",
+      "bytes": 24496
+    },
+    {
+      "name": "脚手架方案.md",
+      "bytes": 27676
+    },
+    {
+      "name": "风格帧拆解.md",
+      "bytes": 37485
+    }
+  ],
+  "images": 8,
+  "source_hashes_match": true,
+  "palette_and_histogram_sums_match": true,
+  "preset_names_in_contract": true,
+  "candidate_times_inside_chapters": true,
+  "proposed_visible_slots": {
+    "C1": 11084,
+    "C2": 7360,
+    "C3": 9044,
+    "C4": 4572
+  },
+  "issues": [],
+  "visual_review": "已查看四张分层标注与四张测量图的总览；文字、图例和框线可读。",
+  "additional_overview": "八图总览.png",
+  "project_scope_revision": "方案1.1：独立新建Unity工程；旧工程仅为只读调研参考；未创建工程。",
+  "revision_local_links_valid": true
+}
